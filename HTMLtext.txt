@@ -1,0 +1,1189 @@
+META TAG (title): SA Race Guide | South Africa's Running Calendar
+    
+    
+    
+        :root {
+            --primary: #FF6B35;
+            --primary-dark: #E85A2D;
+            --secondary: #004E89;
+            --accent: #1A936F;
+            --dark: #0F1419;
+            --gray-900: #1A202C;
+            --gray-800: #2D3748;
+            --gray-700: #4A5568;
+            --gray-600: #718096;
+            --gray-400: #A0AEC0;
+            --gray-200: #E2E8F0;
+            --gray-100: #F7FAFC;
+            --white: #FFFFFF;
+            --sa-gold: #FFB800;
+            --sa-green: #007749;
+            --sa-blue: #001489;
+            --sa-red: #DE3831;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--gray-100);
+            color: var(--gray-900);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        .navbar {
+            background: var(--white);
+            box-shadow: 0 2px 20px rgba(0,0,0,0.08);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 3px solid var(--primary);
+        }
+
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-size: 1.5rem;
+            font-weight: 900;
+            color: var(--dark);
+            text-decoration: none;
+            letter-spacing: -0.5px;
+        }
+
+        .logo i {
+            color: var(--primary);
+            font-size: 2rem;
+        }
+
+        .logo span {
+            color: var(--primary);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--gray-700);
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: color 0.3s;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -6px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: width 0.3s;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-actions {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        .btn {
+            padding: 0.625rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            border: none;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: var(--white);
+            box-shadow: 0 4px 15px rgba(255,107,53,0.3);
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255,107,53,0.4);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--gray-700);
+            border: 2px solid var(--gray-200);
+        }
+
+        .btn-outline:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--dark) 0%, var(--gray-900) 50%, var(--secondary) 100%);
+            color: var(--white);
+            padding: 5rem 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            opacity: 0.5;
+        }
+
+        .hero-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            letter-spacing: -1px;
+        }
+
+        .hero-content h1 span {
+            color: var(--primary);
+        }
+
+        .hero-subtitle {
+            font-size: 1.25rem;
+            color: var(--gray-400);
+            margin-bottom: 2.5rem;
+            max-width: 500px;
+            line-height: 1.7;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 3rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat-value {
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: var(--primary);
+            line-height: 1;
+        }
+
+        .stat-label {
+            font-size: 0.875rem;
+            color: var(--gray-400);
+            margin-top: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Countdown Card */
+        .countdown-card {
+            background: rgba(255,255,255,0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 20px;
+            padding: 2.5rem;
+        }
+
+        .countdown-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .countdown-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--primary);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        .countdown-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+        }
+
+        .countdown-subtitle {
+            font-size: 0.875rem;
+            color: var(--gray-400);
+        }
+
+        .countdown-timer {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .timer-unit {
+            background: rgba(0,0,0,0.3);
+            border-radius: 12px;
+            padding: 1.5rem 1rem;
+            text-align: center;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .timer-value {
+            font-size: 2rem;
+            font-weight: 900;
+            color: var(--white);
+            line-height: 1;
+        }
+
+        .timer-label {
+            font-size: 0.75rem;
+            color: var(--gray-400);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 0.5rem;
+        }
+
+        .countdown-cta {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .countdown-cta .btn {
+            flex: 1;
+            justify-content: center;
+        }
+
+        /* Search Section */
+        .search-section {
+            background: var(--white);
+            padding: 2rem;
+            margin-top: -3rem;
+            position: relative;
+            z-index: 10;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+            border-radius: 16px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+        }
+
+        .search-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr auto;
+            gap: 1rem;
+            align-items: end;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .form-label {
+            font-size: 0.875rem;
+            font-weight: 600;
+            color: var(--gray-700);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .form-control {
+            padding: 0.875rem 1rem;
+            border: 2px solid var(--gray-200);
+            border-radius: 10px;
+            font-size: 0.95rem;
+            font-family: inherit;
+            transition: all 0.3s;
+            background: var(--white);
+            width: 100%;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(255,107,53,0.1);
+        }
+
+        .search-btn {
+            padding: 0.875rem 2rem;
+            height: fit-content;
+        }
+
+        /* Featured Section */
+        .section {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 5rem 2rem;
+        }
+
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: end;
+            margin-bottom: 3rem;
+        }
+
+        .section-title {
+            font-size: 2.25rem;
+            font-weight: 900;
+            color: var(--dark);
+            letter-spacing: -0.5px;
+        }
+
+        .section-title span {
+            color: var(--primary);
+        }
+
+        .section-subtitle {
+            color: var(--gray-600);
+            margin-top: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        .view-all {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: gap 0.3s;
+        }
+
+        .view-all:hover {
+            gap: 0.75rem;
+        }
+
+        /* Race Cards Grid */
+        .races-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .race-card {
+            background: var(--white);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+            transition: all 0.3s;
+            border: 1px solid var(--gray-200);
+            position: relative;
+        }
+
+        .race-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 40px rgba(0,0,0,0.12);
+        }
+
+        .race-card.featured {
+            border: 2px solid var(--primary);
+        }
+
+        .race-badge {
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+            background: var(--primary);
+            color: var(--white);
+            padding: 0.35rem 0.875rem;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            z-index: 2;
+        }
+
+        .race-badge.trail {
+            background: var(--accent);
+        }
+
+        .race-badge.road {
+            background: var(--secondary);
+        }
+
+        .race-badge.ultra {
+            background: var(--sa-red);
+        }
+
+        .race-image {
+            height: 200px;
+            background: linear-gradient(135deg, var(--gray-800), var(--gray-900));
+            position: relative;
+            overflow: hidden;
+        }
+
+        .race-image::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 60%;
+            background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+        }
+
+        .race-image-content {
+            position: absolute;
+            bottom: 1rem;
+            left: 1.5rem;
+            z-index: 2;
+            color: var(--white);
+        }
+
+        .race-date {
+            font-size: 0.875rem;
+            font-weight: 700;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .race-name {
+            font-size: 1.25rem;
+            font-weight: 800;
+            margin-top: 0.25rem;
+            line-height: 1.3;
+        }
+
+        .race-body {
+            padding: 1.5rem;
+        }
+
+        .race-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .race-meta-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.875rem;
+            color: var(--gray-600);
+            font-weight: 500;
+        }
+
+        .race-meta-item i {
+            color: var(--primary);
+            width: 16px;
+        }
+
+        .race-distances {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .distance-tag {
+            background: var(--gray-100);
+            color: var(--gray-700);
+            padding: 0.35rem 0.75rem;
+            border-radius: 6px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            border: 1px solid var(--gray-200);
+        }
+
+        .distance-tag.major {
+            background: rgba(255,107,53,0.1);
+            color: var(--primary);
+            border-color: rgba(255,107,53,0.2);
+        }
+
+        .race-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 1.25rem;
+            border-top: 1px solid var(--gray-200);
+        }
+
+        .race-status {
+            font-size: 0.875rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .status-open {
+            color: var(--accent);
+        }
+
+        .status-closing {
+            color: var(--sa-gold);
+        }
+
+        .status-closed {
+            color: var(--sa-red);
+        }
+
+        .race-price {
+            font-size: 1.125rem;
+            font-weight: 900;
+            color: var(--dark);
+        }
+
+        /* Filters Bar */
+        .filters-bar {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2.5rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .filter-chip {
+            padding: 0.625rem 1.25rem;
+            border-radius: 50px;
+            border: 2px solid var(--gray-200);
+            background: var(--white);
+            color: var(--gray-700);
+            font-weight: 600;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-family: inherit;
+        }
+
+        .filter-chip:hover, .filter-chip.active {
+            background: var(--primary);
+            color: var(--white);
+            border-color: var(--primary);
+        }
+
+        /* Province Grid */
+        .provinces-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .province-card {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 1.5rem;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border: 2px solid transparent;
+            transition: all 0.3s;
+            cursor: pointer;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .province-card:hover {
+            border-color: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        .province-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--gray-100);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            font-size: 1.5rem;
+            color: var(--primary);
+        }
+
+        .province-name {
+            font-weight: 800;
+            font-size: 1rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .province-count {
+            font-size: 0.875rem;
+            color: var(--gray-600);
+        }
+
+        /* Newsletter */
+        .newsletter {
+            background: linear-gradient(135deg, var(--secondary), var(--gray-900));
+            border-radius: 24px;
+            padding: 4rem;
+            color: var(--white);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .newsletter::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 400px;
+            height: 400px;
+            background: var(--primary);
+            border-radius: 50%;
+            opacity: 0.1;
+        }
+
+        .newsletter h2 {
+            font-size: 2.5rem;
+            font-weight: 900;
+            margin-bottom: 1rem;
+            position: relative;
+        }
+
+        .newsletter p {
+            color: var(--gray-400);
+            max-width: 500px;
+            margin: 0 auto 2rem;
+            position: relative;
+        }
+
+        .newsletter-form {
+            display: flex;
+            gap: 1rem;
+            max-width: 500px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .newsletter-form input {
+            flex: 1;
+            padding: 1rem 1.5rem;
+            border-radius: 12px;
+            border: none;
+            font-size: 1rem;
+            font-family: inherit;
+        }
+
+        .newsletter-form .btn {
+            padding: 1rem 2rem;
+            white-space: nowrap;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: var(--gray-400);
+            padding: 4rem 2rem 2rem;
+            margin-top: 4rem;
+        }
+
+        .footer-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 4rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-brand .logo {
+            color: var(--white);
+            margin-bottom: 1rem;
+        }
+
+        .footer-brand p {
+            line-height: 1.8;
+            max-width: 300px;
+        }
+
+        .footer-title {
+            color: var(--white);
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            font-size: 1rem;
+        }
+
+        .footer-links {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .footer-links a {
+            color: var(--gray-400);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary);
+        }
+
+        .footer-bottom {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding-top: 2rem;
+            border-top: 1px solid var(--gray-800);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            background: var(--gray-800);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .social-links a:hover {
+            background: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-in {
+            animation: fadeInUp 0.6s ease forwards;
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .hero-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .search-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero-stats {
+                gap: 1.5rem;
+            }
+            
+            .races-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .countdown-timer {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .newsletter {
+                padding: 2rem;
+            }
+            
+            .newsletter-form {
+                flex-direction: column;
+            }
+            
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+        }
+
+        /* Loading State */
+        .skeleton {
+            background: linear-gradient(90deg, var(--gray-200) 25%, var(--gray-100) 50%, var(--gray-200) 75%);
+            background-size: 200% 100%;
+            animation: shimmer 1.5s infinite;
+            border-radius: 8px;
+        }
+
+        @keyframes shimmer {
+            0% { background-position: 200% 0; }
+            100% { background-position: -200% 0; }
+        }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--gray-100);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--gray-400);
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--gray-600);
+        }
+    
+
+    
+    
+        
+            
+                
+                SA RACE GUIDE
+            
+            
+                
+• Find Races                
+• Provinces                
+• Major Events                
+• Calendar                
+• Training            
+            
+                 Log In
+                 Submit Race
+            
+        
+    
+
+    
+    
+        
+            
+                Discover South Africa's Best Running Races
+                From the Comrades Marathon to local parkruns, find every road race, trail run, and ultra in South Africa — updated daily.
+                
+                
+                    
+                        240+
+                        Upcoming Races
+                    
+                    
+                        9
+                        Provinces
+                    
+                    
+                        50K+
+                        Active Runners
+                    
+                
+
+                
+                     Browse Race Calendar
+                
+            
+
+            
+                
+                    
+                        
+                    
+                    
+                        Comrades Marathon 2025
+                        The Ultimate Human Race • 90km
+                    
+                
+                
+                
+                    
+                        --
+                        Days
+                    
+                    
+                        --
+                        Hours
+                    
+                    
+                        --
+                        Minutes
+                    
+                    
+                        --
+                        Seconds
+                    
+                
+
+                
+                    Enter Now
+                    Qualifiers
+                
+            
+        
+    
+
+    
+    
+        
+            
+                Search Races
+                
+            
+            
+                Province
+                
+                    All Provinces
+                    Gauteng
+                    Western Cape
+                    KwaZulu-Natal
+                    Mpumalanga
+                    Free State
+                    Eastern Cape
+                    Limpopo
+                    North West
+                    Northern Cape
+                
+            
+            
+                Distance
+                
+                    Any Distance
+                    5 km
+                    10 km
+                    Half Marathon
+                    Marathon
+                    Two Oceans (56km)
+                    Comrades (90km)
+                    Ultra +
+                
+            
+            
+                Type
+                
+                    All Types
+                    Road Running
+                    Trail Running
+                    Ultra Marathon
+                
+            
+            
+                 Search
+            
+        
+    
+
+    
+    
+        
+            
+                Featured Races
+                Major events and qualifiers happening soon
+            
+            View All 
+        
+
+        
+            All Races
+            Road Running
+            Trail Running
+            Ultra Marathon
+            Comrades Qualifier
+            Two Oceans Qualifier
+        
+
+        
+            
+        
+    
+
+    
+    
+        
+            
+                
+                    Races by Province
+                    Explore running events across all 9 provinces
+                
+            
+            
+            
+                
+                    
+                        
+                    
+                    Gauteng
+                    68 upcoming races
+                
+                
+                    
+                        
+                    
+                    Western Cape
+                    52 upcoming races
+                
+                
+                    
+                        
+                    
+                    KwaZulu-Natal
+                    45 upcoming races
+                
+                
+                    
+                        
+                    
+                    Mpumalanga
+                    28 upcoming races
+                
+                
+                    
+                        
+                    
+                    Free State
+                    19 upcoming races
+                
+                
+                    
+                        
+                    
+                    Eastern Cape
+                    16 upcoming races
+                
+                
+                    
+                        
+                    
+                    Limpopo
+                    14 upcoming races
+                
+                
+                    
+                        
+                    
+                    North West
+                    12 upcoming races
+                
+            
+        
+    
+
+    
+    
+        
+            Never Miss a Race
+            Get the latest South African running events, entry openings, and race reminders delivered to your inbox weekly.
+            
+                
+                Subscribe Free
+            
+        
+    
+
+    
+    
+        
+            
+                
+                    
+                    SA RACE GUIDE
+                
+                South Africa's most comprehensive running race calendar. We track road races, trail runs, ultras, and fun runs across all 9 provinces.
+            
+            
+                Races
+                
+                    
+• This Weekend                    
+• Comrades Qualifiers                    
+• Two Oceans Qualifiers                    
+• Trail Running                    
+• Ultra Marathons                
+            
+            
+                Resources
+                
+                    
+• Running Clubs                    
+• Coaches                    
+• Shoe Guide                    
+• Training Plans                    
+• Nutrition                
+            
+            
+                Company
+                
+                    
+• About Us                    
+• Submit a Race                    
+• Advertising                    
+• Contact                    
+• Privacy Policy                
+            
+        
+        
+             2025 SA Race Guide. All rights reserved.
